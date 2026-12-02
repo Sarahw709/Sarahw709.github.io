@@ -4,113 +4,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sarah Wheeler's Portfolio</title>
+    <title>Sarah Wheeler — Digital Artist</title>
+    <meta name="description" content="Portfolio of Sarah Wheeler, a digital artist and designer studying at San Jose State University.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Domine:wght@400..700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="nav-brand">
-                <a href="#">
-                    <h1>Sarah Wheeler</h1>
-                </a>
-            </div>
-            <div class="nav">
-                <button class="hamburger">≡</button>
-                <ul class="nav-menu">
-                    <li><a href="#about-section">About</a></li>
-                    <li><a href="#portfolio-section">Work</a></li>
-                    <li><a href="#contact-section">Contact</a></li>
-                    <li><a href="resume/SARAH_WHEELER_ResumeFinal.pdf">Resume</a></li>  
+    <header class="site-header">
+        <a class="wordmark" href="#top">Sarah Wheeler</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a class="nav-resume" href="resume/SARAH_WHEELER_ResumeFinal.pdf">Resume</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="wrap">
+                <p class="eyebrow">Digital artist and designer</p>
+                <h1>Sarah Wheeler</h1>
+                <p class="lede">Illustration, animation, and visual design shaped by memory, identity, and the places I know.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#work">View work</a>
+                    <a class="button button-ghost" href="resume/SARAH_WHEELER_ResumeFinal.pdf">Resume</a>
+                </div>
+                <ul class="facts">
+                    <li><span>Study</span>Digital Art and Media, San Jose State University</li>
+                    <li><span>Based</span>Bay Area</li>
+                    <li><span>Practice</span>Illustration, animation, and visual design</li>
                 </ul>
             </div>
-        </nav>
+        </section>
 
-    </header>
-    <main>
-        <section class="about-section" id="about-section">
-            <div class="about-content">
-                <h2><span class="accent-1">⋆˙⟡</span>About Me</h2>
-                <p>My name is Sarah Wheeler, and I am a fourth-year transfer student at San Jose State University. I
-                    transferred from Las Positas College, and I have lived in the Bay Area for my entire life. I am
-                    studying Digital Art and Media at San Jose State University, and in my spare time I am learning the
-                    fundamentals of UI/UX design through a CalArts course on Coursera. Curently, my artistic style consists of all types of digital art, whether it is
-                    illustration, animation, or visual design. I often find inspiration from
-                    people, places and things that I love in my life. Much of my work explores themes such as memory and
-                    identity, creating profound narratives that evoke a sense of
-                    curiosity or introspection. In the future, my goal is to pursue a career in a creative digital environment, such as
-                    interactive media, design, illustration, animation, creative art director, or anywhere else where I
-                    can flourish and collaborate with others who share the same passion and ideas as me.</p>
+        <section class="section" id="work">
+            <div class="wrap">
+                <div class="section-heading">
+                    <h2>Selected work</h2>
+                    <p>Design, illustration, animation, and 3D modeling.</p>
+                </div>
+                <div class="work-grid">
+                    <a class="work-card" href="projects/project-template/bitemap.html">
+                        <span class="work-frame"><img src="images/Bitemapmain.jpg" alt="BiteMap app screens"></span>
+                        <div class="work-meta">
+                            <span class="work-index">01</span>
+                            <h3>BiteMap</h3>
+                            <span class="category">Design</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/silverblade.html">
+                        <span class="work-frame"><img src="images/silverblade.jpg" alt="Silver Blade brochure"></span>
+                        <div class="work-meta">
+                            <span class="work-index">02</span>
+                            <h3>Silver Blade</h3>
+                            <span class="category">Design</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/life-and-death.html">
+                        <span class="work-frame"><img src="images/Color_Theory_Final_Project-2.jpg" alt="Life and Death illustration"></span>
+                        <div class="work-meta">
+                            <span class="work-index">03</span>
+                            <h3>Life and Death</h3>
+                            <span class="category">Illustration</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/marshall-applewhite.html">
+                        <span class="work-frame"><img src="images/marshall-applewhite2.jpg" alt="Marshall Applewhite vector portrait"></span>
+                        <div class="work-meta">
+                            <span class="work-index">04</span>
+                            <h3>Marshall Applewhite</h3>
+                            <span class="category">Illustration</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/washed-away.html">
+                        <span class="work-frame"><img src="images/Washed-Away.jpg" alt="Washed Away illustration"></span>
+                        <div class="work-meta">
+                            <span class="work-index">05</span>
+                            <h3>Washed Away</h3>
+                            <span class="category">Illustration</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/self-playing-game.html">
+                        <span class="work-frame"><img src="images/video-game.jpg" alt="Self-playing video game still"></span>
+                        <div class="work-meta">
+                            <span class="work-index">06</span>
+                            <h3>Self-Playing Video Game</h3>
+                            <span class="category">Animation</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/fragmented-memories.html">
+                        <span class="work-frame"><img src="images/fragmented-memories.jpg" alt="Fragmented Memories still"></span>
+                        <div class="work-meta">
+                            <span class="work-index">07</span>
+                            <h3>Fragmented Memories</h3>
+                            <span class="category">Animation</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/into-the-wilderness.html">
+                        <span class="work-frame"><img src="images/into-the-wilderness.jpg" alt="Into the Wilderness still"></span>
+                        <div class="work-meta">
+                            <span class="work-index">08</span>
+                            <h3>Into the Wilderness</h3>
+                            <span class="category">Animation</span>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects/project-template/art102-final.html">
+                        <span class="work-frame"><img src="images/art102-final.jpg" alt="Unsettling Doll, a 3D character render"></span>
+                        <div class="work-meta">
+                            <span class="work-index">09</span>
+                            <h3>Unsettling Doll</h3>
+                            <span class="category">3D</span>
+                        </div>
+                    </a>
+                </div>
             </div>
         </section>
-        <section class="portfolio-section" id="portfolio-section">
-            <div class="portfolio-content">
-                <h2>My Work</h2>
-                <h3>Design</h3>
-                <div class="flex-container-grid">
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/bitemap.html"><img src="images/Bitemapmain.jpg" alt="Bitemap"></a>
-                    </div>
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/silverblade.html"><img src="images/silverblade.jpg" alt="Silver Blade"></a>
-                    </div>
-                </div>
 
-                <h3>Digital Illustration</h3>
-                <div class="flex-container-grid">
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/life-and-death.html"><img src="images/Color_Theory_Final_Project-2.jpg" alt="Life and Death"></a>
-                    </div>
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/marshall-applewhite.html"><img src="images/marshall-applewhite2.jpg" alt="Marshall Applewhite"></a>
-                    </div>
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/washed-away.html"><img src="images/Washed-Away.jpg" alt="Washed Away"></a>
-                    </div>
-                </div>
-
-                <h3>Video and Animation</h3>
-                <div class="flex-container-grid">
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/self-playing-game.html"><img src="images/video-game.jpg" alt="Self-Playing Video Game"></a>
-                    </div>
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/fragmented-memories.html"><img src="images/fragmented-memories.jpg" alt="Fragmented Memories"></a>
-                    </div>
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/into-the-wilderness.html"><img src="images/into-the-wilderness.jpg" alt="Into the Wilderness"></a>
-                    </div>
-                </div>
-
-                <h3>3D Modeling</h3>
-                <div class="flex-container-grid">
-                    <div class="portfolio-item flex-item-grid">
-                        <a href="projects/project-template/art102-final.html"><img src="images/art102-final.jpg" alt="Art 102 Final"></a>
-                    </div>
+        <section class="section" id="about">
+            <div class="wrap about-layout">
+                <h2>About</h2>
+                <div class="about-copy">
+                    <p>My name is Sarah Wheeler, and I am a fourth-year transfer student at San Jose State University. I transferred from Las Positas College, and I have lived in the Bay Area for my entire life. I am studying Digital Art and Media at San Jose State University, and in my spare time I am learning the fundamentals of UI/UX design through a CalArts course on Coursera.</p>
+                    <p>Currently, my artistic style consists of all types of digital art, whether it is illustration, animation, or visual design. I often find inspiration from people, places and things that I love in my life.</p>
+                    <p>Much of my work explores themes such as memory and identity, creating profound narratives that evoke a sense of curiosity or introspection. In the future, my goal is to pursue a career in a creative digital environment, such as interactive media, design, illustration, animation, creative art director, or anywhere else where I can flourish and collaborate with others who share the same passion and ideas as me.</p>
                 </div>
             </div>
         </section>
-        <section class="contact-section" id="contact-section">
-            <div class="contact-content">
-                <h2>Contact Me</h2>
-                <p>Email: Sarahhhjane200@gmail.com </p>
-            </div>
 
+        <section class="section" id="contact">
+            <div class="wrap contact-panel">
+                <div>
+                    <h2>Contact</h2>
+                    <a class="email" href="mailto:Sarahhhjane200@gmail.com">Sarahhhjane200@gmail.com</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/_.sarahhjanee/">Instagram</a>
+                    <a href="https://www.linkedin.com/in/sarah-wheeler-b6b1b1338/">LinkedIn</a>
+                    <a href="https://www.youtube.com/@SarahWheeler-x7e">YouTube</a>
+                </div>
+            </div>
         </section>
     </main>
-    <footer class="flex-container">
-        <p>&copy; 2025 Sarah Wheeler</p>
-        <div class="social-links">
-            <a href="https://www.instagram.com/_.sarahhjanee/"> <img src="images/icon-logo-instagram.png" alt=""> </a>
-            <a href="https://www.linkedin.com/in/sarah-wheeler-b6b1b1338/"> <img src="images/icon-logo-linkedin.png"
-                    alt=""> </a>
-            <a href="https://www.youtube.com/@SarahWheeler-x7e"> <img src="images/icon-logo-youtube.png" alt=""> </a>
-        </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sarah Wheeler</p>
+        <a href="#top">Back to top</a>
     </footer>
     <script src="js/hamburger.js"></script>
 </body>
