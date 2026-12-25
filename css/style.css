@@ -259,6 +259,10 @@ footer.bar {
     padding: 4.5rem 0;
 }
 
+#work {
+    border-bottom: 1px solid var(--line);
+}
+
 .section-heading {
     display: flex;
     justify-content: space-between;
@@ -285,6 +289,20 @@ footer.bar {
     color: var(--quiet);
     text-align: right;
     font-size: 0.95rem;
+}
+
+.work-groups {
+    display: grid;
+    gap: 3.5rem;
+}
+
+.work-group h3 {
+    margin-bottom: 1.35rem;
+    font-family: var(--serif);
+    font-size: clamp(1.7rem, 3vw, 2.35rem);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    line-height: 1;
 }
 
 .work-grid {
@@ -317,44 +335,29 @@ footer.bar {
     transform: scale(1.015);
 }
 
-.work-meta {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    align-items: baseline;
-    gap: 0.85rem;
-    padding-top: 0.85rem;
-}
-
-.work-index,
-.category {
-    color: var(--quiet);
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-}
-
-.work-meta h3 {
-    font-family: var(--serif);
-    font-size: 1.55rem;
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.15;
-}
-
-.work-card:hover h3 {
-    font-style: italic;
+.work-card-slide img {
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #fbfaf8;
 }
 
 .about-layout {
     display: grid;
-    grid-template-columns: minmax(9rem, 14rem) minmax(0, 40rem);
+    grid-template-columns: minmax(14rem, 20rem) minmax(0, 40rem);
     gap: 2rem 3rem;
     align-items: start;
 }
 
+.about-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 18%;
+}
+
 .about-layout h2 {
     font-size: clamp(2.2rem, 4vw, 3.4rem);
+    margin-bottom: 1.25rem;
 }
 
 .about-copy p + p {
@@ -438,7 +441,7 @@ footer.bar {
 
 .project h1 {
     margin: 0.45rem 0 1.5rem;
-    max-width: min(14ch, 100%);
+    max-width: min(16ch, 100%);
     font-size: clamp(3.2rem, 8vw, 5.6rem);
 }
 
@@ -455,6 +458,11 @@ footer.bar {
 
 .project-copy a {
     color: var(--ink);
+}
+
+.project-copy .button {
+    margin-top: 0.5rem;
+    color: var(--paper);
 }
 
 .project-media {
@@ -474,6 +482,10 @@ footer.bar {
     .work-grid,
     .about-layout {
         grid-template-columns: 1fr;
+    }
+
+    .about-photo {
+        max-width: 18rem;
     }
 
     .section-heading,
