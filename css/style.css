@@ -184,7 +184,7 @@ footer.bar {
 }
 
 .hero .eyebrow {
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.9rem;
 }
 
 .hero-heading {
@@ -472,11 +472,20 @@ footer.bar {
     margin-top: 2.25rem;
 }
 
-.project-media iframe {
+.project-media iframe,
+.project-media video {
     width: 100%;
-    aspect-ratio: 16 / 9;
     border: 0;
     background: var(--ink);
+}
+
+.project-media iframe {
+    aspect-ratio: 16 / 9;
+}
+
+.project-media video {
+    height: auto;
+    aspect-ratio: auto;
 }
 
 @media (max-width: 800px) {
