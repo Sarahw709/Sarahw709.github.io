@@ -195,7 +195,7 @@ footer.bar {
 }
 
 .hero-flowers {
-    width: clamp(8.5rem, 18vw, 14rem);
+    width: clamp(6.85rem, 14.5vw, 11.27rem);
     height: auto;
     flex: 0 0 auto;
     margin-left: clamp(0.85rem, 2vw, 1.5rem);
@@ -540,7 +540,7 @@ footer.bar {
     }
 
     .hero-flowers {
-        width: clamp(5.5rem, 28vw, 7.5rem);
+        width: clamp(4.43rem, 22.55vw, 6.04rem);
         margin-left: 0.45rem;
     }
 }
